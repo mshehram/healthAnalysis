@@ -1,0 +1,49 @@
+{
+  "conditions": [
+    {
+      "name": "Thyroid",
+      "symptoms": [
+        "fatigue",
+        "weight changes",
+        "sensitivity to cold or heat"
+      ],
+      "prevention": [
+        "regular checkups",
+        "balanced diet",
+        "iodine in diet"
+      ],
+      "treatment": "Consult endocrinologist; medication as prescribed",
+      "imagesrc": "thyroid.jpg"
+    },
+    {
+      "name": "Diabetes",
+      "symptoms": [
+        "increased thirst",
+        "frequent urination",
+        "blurred vision"
+      ],
+      "prevention": [
+        "healthy diet",
+        "regular exercise",
+        "maintain healthy weight"
+      ],
+      "treatment": "Diet control, exercise, oral medication or insulin as advised",
+      "imagesrc": "diabetes.jpg"
+    },
+    {
+      "name": "High Blood Pressure",
+      "symptoms": [
+        "headaches",
+        "shortness of breath",
+        "nosebleeds"
+      ],
+      "prevention": [
+        "low salt diet",
+        "regular exercise",
+        "limit alcohol"
+      ],
+      "treatment": "Lifestyle changes and antihypertensive medications",
+      "imagesrc": "blood_pressure.jpg"
+    }
+  ]
+}
